@@ -1,0 +1,11 @@
+# crawl4ai - Modern web crawler with automatic infinite scroll, proxy support, and advanced extraction
+crawl4ai @ git+https://github.com/unclecode/crawl4ai.git
+
+# Supporting libraries for structured data extraction
+beautifulsoup4
+lxml
+requests
+markdownify
+
+# Legacy selenium-based scraper dependencies (kept for backward compatibility)
+selenium

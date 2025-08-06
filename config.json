@@ -1,0 +1,28 @@
+{
+  "scraper_settings": {
+    "output_dir": "scraped_data",
+    "max_retries": 3,
+    "delay_between_requests": 1.0,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36",
+    "enable_infinite_scroll": true,
+    "scroll_delay": 2,
+    "max_scroll_attempts": 5
+  },
+  "crawler_settings": {
+    "headless": true,
+    "verbose": true,
+    "include_raw_html": true,
+    "bypass_cache": false
+  },
+  "output_formats": {
+    "save_json": true,
+    "save_csv": true,
+    "save_markdown": true,
+    "save_html": true
+  },
+  "example_urls": [
+    "https://example.com",
+    "https://httpbin.org/html",
+    "https://quotes.toscrape.com"
+  ]
+}
